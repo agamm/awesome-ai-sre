@@ -103,6 +103,7 @@
 - [LogicMonitor](https://www.logicmonitor.com) - Cloud-based infrastructure monitoring with Edwin AI agent for plain-language summaries, predictive analytics, and capacity forecasting.
 - [Selector AI](https://www.selector.ai) - AI-powered network observability with Network Large Language Model, 90% alert noise reduction, and digital twin modeling.
 - [Keep](https://www.keephq.dev) - Open source AIOps and alert management with correlation across monitoring tools and 50+ integrations.
+- [Agent Barn](https://agentbarn.dev) - Open-source (Apache-2.0) control plane for AI agents that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm. Every conversation, tool call, log and cost is recorded.
 
 ## Log Analysis and Anomaly Detection
 
