@@ -76,6 +76,7 @@
 - [Zenduty](https://zenduty.com) - On-call and incident management with AI Summarizer, AI Postmortem, and AI Scheduling. Acquired by Xurrent, rebranding to Xurrent IMR.
 - [BetterStack](https://betterstack.com) - Developer-friendly uptime monitoring and incident management with integrated observability.
 - [Spike](https://spike.sh) - Incident management and on-call platform, exposed to AI agents (Claude, ChatGPT, Cursor) through a remote MCP server.
+- [12happy](https://www.12hpy.com) - Uptime monitoring with status pages, alerts confirmed from a second location, and an MCP server so AI agents can create monitors and read incidents.
 
 ## Observability Platforms
 
