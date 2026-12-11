@@ -62,6 +62,7 @@
 
 - [Lightrun](https://lightrun.com) - AI SRE platform for autonomous code remediation that lets you add logs, snapshots, and metrics to production without restarts.
 - [Sentry Seer](https://sentry.io/product/seer/) - AI debugging agent built on production telemetry that identifies actionable issues, performs root cause analysis, and generates code fixes.
+- [Squasher](https://squasher.ai) - AI-native observability platform combining Sentry SDK, log drains, and OTLP ingest with cited-evidence AI triage and reviewable fix PRs.
 
 ## Incident Management
 
