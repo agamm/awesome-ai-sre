@@ -55,6 +55,7 @@
 - [Hyground](https://hyground.ai) - A sovereign AI SRE agent built to operate complex software across your entire stack, automatically find root causes and cut DevOps toil.
 - [Aiden for SRE](https://stackgen.com/product/aiden-for-sre) - It acts autonomously on recurring incidents and works complex ones alongside your team through to resolution — policy-bound and fully auditable.
 - [UTU Engine](https://utu-engine.com/) - Free self-hosted, application-centric AI incident investigation platform with scoped diagnostics, cross-application investigations and configurable LLM providers.
+- [Polylane](https://polylane.com) - AI SRE agent that detects production issues from your metrics, logs, and traces, investigates them with cited evidence, and opens pull requests with the fix.
 
 ## AI Production Debugging
 
