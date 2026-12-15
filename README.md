@@ -55,6 +55,7 @@
 - [Hyground](https://hyground.ai) - A sovereign AI SRE agent built to operate complex software across your entire stack, automatically find root causes and cut DevOps toil.
 - [Aiden for SRE](https://stackgen.com/product/aiden-for-sre) - It acts autonomously on recurring incidents and works complex ones alongside your team through to resolution — policy-bound and fully auditable.
 - [Polylane](https://polylane.com) - AI SRE agent that detects production issues from your metrics, logs, and traces, investigates them with cited evidence, and opens pull requests with the fix.
+- [Operate](https://operatex.dev) - Self-hosted AI platform that investigates production issues inside your network with your code, logs and data, uses your own model, and proposes fixes your team approves.
 
 ## AI Production Debugging
 
