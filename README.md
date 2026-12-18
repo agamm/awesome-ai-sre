@@ -88,6 +88,7 @@
 - [Splunk](https://www.splunk.com) - Enterprise observability with AI-driven anomaly detection at scale and ITSI with ML-based predictive analytics. Part of Cisco.
 - [Elastic AI Assistant](https://www.elastic.co/elasticsearch/ai-assistant) - AI assistant in Kibana for natural language log, metrics, and trace querying with contextual alert triage and RAG-powered knowledge base.
 - [Honeycomb](https://www.honeycomb.io) - Observability for distributed services with Query Assistant, Honeycomb Intelligence, AI-guided Canvas workspace, and hosted MCP server.
+- [ClickStack](https://clickhouse.com/clickstack) - Open source OpenTelemetry-native observability on ClickHouse with a built-in MCP server that gives AI agents investigation tools for logs, traces, and metrics.
 - [Coroot](https://coroot.com) - Open source observability with AI-powered root cause analysis and eBPF-based auto-instrumentation.
 - [Last9](https://last9.io) - Unified observability with Agentic SRE SDK, AI copilot integration with Claude, Cursor, and Slack, and managed TSDB.
 - [SigNoz](https://signoz.io) - Open source OpenTelemetry-native observability platform for logs, metrics, and traces with unified correlation analysis.
