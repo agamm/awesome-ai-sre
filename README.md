@@ -60,6 +60,7 @@
 
 *AI-powered tools for debugging production applications in real-time — adding observability without redeployments and autonomously remediating code issues.*
 
+- [Agnost AI](https://agnost.ai/) - Monitoring and evals for AI agents in production that judges every conversation from OpenTelemetry traces, alerts on failures, and can open a tested fix as a pull request.
 - [Lightrun](https://lightrun.com) - AI SRE platform for autonomous code remediation that lets you add logs, snapshots, and metrics to production without restarts.
 - [Sentry Seer](https://sentry.io/product/seer/) - AI debugging agent built on production telemetry that identifies actionable issues, performs root cause analysis, and generates code fixes.
 
