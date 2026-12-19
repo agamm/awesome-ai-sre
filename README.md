@@ -135,6 +135,7 @@
 - [StackStorm](https://stackstorm.com) - Open source event-driven automation with rules engine, 6000+ actions, and ChatOps. Used by Netflix for self-healing infrastructure.
 - [Ansible Lightspeed](https://www.redhat.com/en/technologies/management/ansible/ansible-lightspeed) - AI-powered Ansible playbook generation via IBM watsonx with natural language to Ansible code and MCP support.
 - [RunWhen](https://www.runwhen.com) - Platform for SRE agent orchestration and automated troubleshooting workflows.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for automated QA, site watch, read-only database health checks, and operational workflow execution with human approval gates.
 
 ## Cloud Cost Optimization
 
