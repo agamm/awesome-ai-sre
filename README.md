@@ -162,6 +162,7 @@
 - [GitHub Copilot Agent Mode](https://github.com/features/copilot) - AI coding assistant with DevOps agent capabilities for infrastructure validation, incident response, and pipeline automation.
 - [GitLab Duo](https://about.gitlab.com/gitlab-duo/) - AI throughout the DevSecOps lifecycle with failed job trace analysis, root cause identification, and Security Analyst Agent.
 - [Grafana Assistant](https://grafana.com/docs/grafana/latest/dashboards/manage-dashboards/#ai-generated-dashboard) - AI assistant for natural language dashboard creation, autonomous incident investigation, and query generation.
+- [AlertOnDown MCP & SRE Skills](https://github.com/dubeychandan996/alertondown-mcp) - Multi-ASN uptime monitoring platform with a 12-tool OAuth 2.1 Streamable HTTP MCP server, 5-stage HTTP waterfalls, deploy markers, and agent skills for incident triage.
 
 ## Agent Benchmarks
 
