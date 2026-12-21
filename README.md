@@ -31,6 +31,7 @@
 - [Cleric](https://cleric.ai) - Autonomous AI SRE teammate that investigates alerts 24/7 and delivers root cause analysis in Slack.
 - [Corelayer](https://corelayer.com) - Agentic production support platform that proactively investigates, resolves, and prevents incidents, with BYOC and on-prem support for regulated environments.
 - [NeuBird](https://neubird.ai) - Agentic AI SRE co-pilot for enterprise IT with LLM-powered telemetry analysis and 230K+ alerts resolved.
+- [NOFire AI](https://www.nofire.ai) - AI agents for on-call, incidents, tickets and problem management, plus an agent studio to build your own agentic operations, on a safe agentic execution runtime.
 - [Phoebe AI](https://phoebe.ai) - Predicts incidents from leading indicators and generates pre-emptive fixes using multi-agent AI swarms.
 - [Ciroos AI](https://ciroos.ai) - Multi-agentic AI SRE teammate built on MCP and A2A architectures for extensible cross-tool orchestration.
 - [Dash0](https://dash0.com) - AI-native observability with specialized agents for on-call triage, PromQL queries, and dashboard automation.
