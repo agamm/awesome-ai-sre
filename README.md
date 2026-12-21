@@ -76,6 +76,7 @@
 - [Zenduty](https://zenduty.com) - On-call and incident management with AI Summarizer, AI Postmortem, and AI Scheduling. Acquired by Xurrent, rebranding to Xurrent IMR.
 - [BetterStack](https://betterstack.com) - Developer-friendly uptime monitoring and incident management with integrated observability.
 - [Spike](https://spike.sh) - Incident management and on-call platform, exposed to AI agents (Claude, ChatGPT, Cursor) through a remote MCP server.
+- [AlertiGate](https://alertigate.com) - Self-hosted reliability platform for Kubernetes that groups alerts into incidents, investigates them with evidence you can re-run, holds fixes for approval, and drafts cited postmortems.
 
 ## Observability Platforms
 
