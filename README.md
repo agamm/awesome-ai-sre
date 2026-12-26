@@ -44,6 +44,7 @@
 - [SRE.ai](https://www.sre.ai) - Natural language AI agents for complex enterprise DevOps workflows including CI/CD and testing.
 - [Sherlocks.ai](https://www.sherlocks.ai) - AI-native SRE assistant that automates incident response, root cause analysis, and outage prevention with institutional memory.
 - [Parity](https://www.tryparity.com) - AI agent for cloud infrastructure reliability and Kubernetes operations.
+- [Parny](https://parny.io/ai-sre-agent) - AI SRE agent that takes the first level of your on-call rotation, investigates alerts and incidents over A2A with a self-hosted SRE agent kit (connectors for Kubernetes, AWS, Prometheus, OpenSearch, and major databases), and runs Kubernetes repair steps only where you allow them.
 - [Beeps](https://beeps.dev) - On-call platform that helps developers and agents resolve downtime faster.
 - [Kura](https://www.usekura.com) - AI DevOps copilot for AWS cloud infrastructure management and incident response.
 - [Wild Moose](https://www.wildmoose.ai) - AI first responder for production incidents that investigates and surfaces root cause in under one minute.
