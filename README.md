@@ -74,6 +74,7 @@
 - [Hyperping](https://hyperping.com) - Uptime, API, and server monitoring with on-call scheduling and status pages, exposed to AI agents through a remote MCP server covering monitors, outages, MTTR/MTTA reporting, and on-call schedules.
 - [Squadcast](https://squadcast.com) - Incident management with AI-driven alert clustering and automatic grouping of related incidents. Acquired by SolarWinds.
 - [Zenduty](https://zenduty.com) - On-call and incident management with AI Summarizer, AI Postmortem, and AI Scheduling. Acquired by Xurrent, rebranding to Xurrent IMR.
+- [Beamfar](https://beamfar.com/mcp-server) - External monitoring for websites (uptime, SSL certificates, DNS, SEO signals) that shows what changed just before an incident, exposed to AI agents through a remote read-only MCP server.
 - [BetterStack](https://betterstack.com) - Developer-friendly uptime monitoring and incident management with integrated observability.
 - [Spike](https://spike.sh) - Incident management and on-call platform, exposed to AI agents (Claude, ChatGPT, Cursor) through a remote MCP server.
 
